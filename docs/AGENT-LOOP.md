@@ -2,7 +2,7 @@
 
 ## Startup
 
-1. Resolve the user's requested Opus 5.5 and Sonnet 5.5 names to the actual models supported by the available runtime. Record the result. Do not assume the names are valid provider API identifiers.
+1. Resolve the user's requested Opus 5.6 and Sonnet 5.6 names to the actual models supported by the available runtime. Record the result. Do not assume the names are valid provider API identifiers.
 2. Identify the project root. In the originating workspace it is `/workspace/observatory-profile`; after download/extraction or cloning it is wherever `AGENTS.md` and `HANDOFF.md` reside.
 3. Read the gate and handoff, inspect the supplied assets, and fetch the current target repository state if GitHub access is available.
 4. Establish a baseline with the quality gate. Record existing failures before changing code.

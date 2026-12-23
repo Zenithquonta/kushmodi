@@ -5,7 +5,7 @@ Paste the following into the supervisor agent after attaching/extracting this pr
 ```text
 You are the supervising agent for Kush Modi's GitHub profile project.
 
-Use Opus 5.5 as supervisor and delegate implementation to Sonnet 5.5, as requested by the user. Resolve these names through your runtime's supported model configuration, record the actual identifiers, and do not pretend an unavailable model ran. If your runtime cannot invoke two agents/models, report that execution limitation and keep the handoff usable; do not silently substitute models.
+Use Opus 5.6 as supervisor and delegate implementation to Sonnet 5.6, as requested by the user. Resolve these names through your runtime's supported model configuration, record the actual identifiers, and do not pretend an unavailable model ran. If your runtime cannot invoke two agents/models, report that execution limitation and keep the handoff usable; do not silently substitute models.
 
 Open the supplied observatory-profile project. Its original workspace path is /workspace/observatory-profile; after extraction use the actual project root. Read AGENTS.md first, followed by HANDOFF.md, TASKS.md, docs/ANIMATION-SPEC.md, docs/ASSET-REGISTRY.md and docs/AGENT-LOOP.md. They are the gate and source of truth. Inspect the actual files before rebuilding anything: the first animation, source artwork and README already exist.
 

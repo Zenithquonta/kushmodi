@@ -12,7 +12,7 @@ Remove employer/clerical-work references from public profile content. Do not rec
 
 ## Roles
 
-The user requests **Opus 5.5 as supervisor** and **Sonnet 5.5 as coder**. Treat these as user-selected model names, not evidence that the current runtime supports those exact identifiers. Use the runtime's available model listing/provider configuration to resolve them. Do not invent an API model identifier, claim an unavailable model ran, or silently substitute a model. Record the actual model identifiers used. If separate models cannot be invoked, explain that specific execution limitation and keep the artifacts usable by another runtime.
+The user requests **Opus 5.6 as supervisor** and **Sonnet 5.6 as coder**. Treat these as user-selected model names, not evidence that the current runtime supports those exact identifiers. Use the runtime's available model listing/provider configuration to resolve them. Do not invent an API model identifier, claim an unavailable model ran, or silently substitute a model. Record the actual model identifiers used. If separate models cannot be invoked, explain that specific execution limitation and keep the artifacts usable by another runtime.
 
 The supervisor decomposes tasks, sets acceptance criteria, delegates narrow implementation tasks, independently checks evidence, requests corrections, and maintains the task ledger. The coder implements assigned tasks and returns changed files, verification evidence, unresolved issues, and a concise summary. The supervisor does not approve a task merely because the coder says it is done.
 

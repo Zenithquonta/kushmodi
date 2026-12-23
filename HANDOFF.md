@@ -242,7 +242,7 @@ GitHub profile-top README behavior requires a public repository with a name equa
 
 ## 11. Agent execution and remaining work
 
-Use `AGENTS.md` as the entry gate and `docs/AGENT-LOOP.md` for delegation. The user-selected supervisor/coder names ("Opus 5.5", "Sonnet 5.5") must be resolved to actual supported runtime identifiers; the repository records roles, not runtime model identifiers. There is no hardcoded provider login or fake background model daemon.
+Use `AGENTS.md` as the entry gate and `docs/AGENT-LOOP.md` for delegation. The user-selected supervisor/coder names ("Opus 5.6", "Sonnet 5.6") must be resolved to actual supported runtime identifiers; the repository records roles, not runtime model identifiers. There is no hardcoded provider login or fake background model daemon.
 
 The next supervisor should first inspect the already-working scene, rather than remake it. `TASKS.md` is the authority on open work: T00-T08, T13, T14, T02-R1 and T02-R2 are marked done there with review records, and the remaining rows (regression-test review, documentation/reproducibility review, publication and CI verification) carry their own current states there. Likely remaining items are the planned `main` cleanup above, a check of the live 2×2 card table and CI result for the latest commit, and refreshing `assets/MANIFEST.json` after any further asset change.
 
