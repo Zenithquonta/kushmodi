@@ -40,10 +40,11 @@ alternative is to keep the repo animation as the hero and add the live view belo
 - Freshness: the server finished its 09:45 UTC render at 09:46:03; camo served the new file at 09:47:53.
 
 
-## Still fallback for the GitHub app (25 Dec 2026)
+## Still live picture as the hero (25 Dec 2026)
 
-The GitHub Android app showed the live hero as a broken image while github.com showed it fine. The live hero now
-puts the still `live.png` in the `<img>` and the animated `live.svg` in a `<source>` with
-`(prefers-reduced-motion: no-preference)`: browsers that allow motion still get the animation, and reduced motion or
-any viewer that ignores `<picture>` or cannot draw SVG gets the still picture. Tried on branch
+The live hero showed as a broken image on github.com and in the GitHub Android app at times. Loading the camo URLs
+directly at 14:45 UTC: camo's `live.svg` stopped partway ("error on line 1 at column 507903: AttValue: ' expected"),
+so only about 0.5 MB of the ~2 MB file arrived, while the same file loaded whole straight from the server and camo
+served `live.png` (840x473) whole. At 05:08 UTC the same day the SVG had come through, so the cut-off is
+intermittent. The hero is now the still `live.png` only (no `<picture>`), still redrawn every render. Tried on branch
 `fix/app-still-fallback` first.

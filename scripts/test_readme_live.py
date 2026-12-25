@@ -29,10 +29,10 @@ class Switch(unittest.TestCase):
         head, _, tail = readme_live.split(README)
         self.assertTrue(live.startswith(head) and live.endswith(tail))
 
-    def test_live_hero_has_animated_source_still_fallback_and_a_visible_way_back(self):
+    def test_live_hero_is_the_still_png_with_a_visible_way_back(self):
         hero = readme_live.split(readme_live.switch(README, HOST))[1]
-        self.assertIn(f'<source media="(prefers-reduced-motion: no-preference)" srcset="https://{HOST}/live.svg" />', hero)
         self.assertIn(f'<img src="https://{HOST}/live.png"', hero)
+        self.assertNotIn('live.svg', hero)
         self.assertIn('href="./assets/observatory.gif"', hero)
 
     def test_bad_hosts_are_refused(self):

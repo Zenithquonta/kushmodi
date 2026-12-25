@@ -1,10 +1,7 @@
 <div align="center">
 
 <!-- hero:start -->
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://observatorysky.duckdns.org/live.svg" />
-  <img src="https://observatorysky.duckdns.org/live.png" width="100%" alt="Kush Modi's observatory live from Mumbai: the real sky, season and weather over the telescope and maker workshop, redrawn through the day" />
-</picture>
+<img src="https://observatorysky.duckdns.org/live.png" width="100%" alt="Kush Modi's observatory live from Mumbai: the real sky, season and weather over the telescope and maker workshop, redrawn through the day" />
 
 <sub>Live from Mumbai, redrawn through the day · weather by <a href="https://open-meteo.com/">Open-Meteo.com</a> · if it does not load, <a href="./assets/observatory.gif">open the animated observatory</a></sub>
 <!-- hero:end -->

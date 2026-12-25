@@ -8,9 +8,9 @@
 Only the block between <!-- hero:start --> and <!-- hero:end --> changes; the host is stored in
 config/observatory.json (it is public, not a secret). GitHub cannot fall back automatically when an image fails to
 load, so live mode also shows a link to the repo animation, and switching back is one command.
-In live mode the <img> is the still live.png and the animated live.svg is a <source>: browsers with motion allowed
-pick the SVG, while reduced motion and viewers that ignore <picture> or cannot draw SVG (the GitHub mobile app)
-get the still picture instead of a broken image.
+In live mode the hero is the still live.png (about 0.4 MB, redrawn every render). GitHub's image proxy (camo) was
+found cutting the ~2 MB animated live.svg off partway (25 Dec 2026), which showed as a broken image; the PNG came
+through whole. The animated view stays on the server and the repo animation stays linked under the picture.
 """
 import argparse
 import json
@@ -32,10 +32,7 @@ REPO_HERO = '''<picture>
 
 
 def live_hero(host):
-    return f'''<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://{host}/live.svg" />
-  <img src="https://{host}/live.png" width="100%" alt="Kush Modi's observatory live from Mumbai: the real sky, season and weather over the telescope and maker workshop, redrawn through the day" />
-</picture>
+    return f'''<img src="https://{host}/live.png" width="100%" alt="Kush Modi's observatory live from Mumbai: the real sky, season and weather over the telescope and maker workshop, redrawn through the day" />
 
 <sub>Live from Mumbai, redrawn through the day · weather by <a href="https://open-meteo.com/">Open-Meteo.com</a> · if it does not load, <a href="./assets/observatory.gif">open the animated observatory</a></sub>
 '''
