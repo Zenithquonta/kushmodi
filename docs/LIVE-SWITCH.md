@@ -39,3 +39,11 @@ alternative is to keep the repo animation as the hero and add the live view belo
   motion the `<source>` selects `live.png` and nothing moves.
 - Freshness: the server finished its 09:45 UTC render at 09:46:03; camo served the new file at 09:47:53.
 
+
+## Still fallback for the GitHub app (25 Dec 2026)
+
+The GitHub Android app showed the live hero as a broken image while github.com showed it fine. The live hero now
+puts the still `live.png` in the `<img>` and the animated `live.svg` in a `<source>` with
+`(prefers-reduced-motion: no-preference)`: browsers that allow motion still get the animation, and reduced motion or
+any viewer that ignores `<picture>` or cannot draw SVG gets the still picture. Tried on branch
+`fix/app-still-fallback` first.
